@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@layer components {
+  /* Base button styles applied to every button */
+  .btn {
+    @apply px-4 py-2 font-semibold rounded-lg transition-colors duration-300;
+  }
+
+  /* Primary button styling */
+  .btn-primary {
+    @apply text-white bg-blue-500 hover:bg-blue-600;
+  }
+
+  /* Secondary button styling */
+  .btn-secondary {
+    @apply text-gray-800 bg-gray-200 hover:bg-gray-300;
+  }
+  h1{
+    @apply text-6xl text-red-800
+  }
+}
